@@ -1,0 +1,2656 @@
+fileFormatVersion: 2
+guid: d5544c207eed2fb419c148e301010c95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1641088281538810086
+    second: Elias Ward_27x31_0
+  - first:
+      213: -9050886839354109577
+    second: Elias Ward_27x31_1
+  - first:
+      213: 7695371568556395849
+    second: Elias Ward_27x31_2
+  - first:
+      213: -3783569259147005849
+    second: Elias Ward_27x31_3
+  - first:
+      213: -9012285312485739373
+    second: Elias Ward_27x31_4
+  - first:
+      213: -9539967359136606
+    second: Elias Ward_27x31_5
+  - first:
+      213: -5469879038416089636
+    second: Elias Ward_27x31_6
+  - first:
+      213: 8500071266230796872
+    second: Elias Ward_27x31_7
+  - first:
+      213: -3882647594170326115
+    second: Elias Ward_27x31_8
+  - first:
+      213: -2062163065205041221
+    second: Elias Ward_27x31_9
+  - first:
+      213: 6415860286637549012
+    second: Elias Ward_27x31_10
+  - first:
+      213: -3373147754791579257
+    second: Elias Ward_27x31_11
+  - first:
+      213: -1627942535911445837
+    second: Elias Ward_27x31_12
+  - first:
+      213: 1355792421053924876
+    second: Elias Ward_27x31_13
+  - first:
+      213: -1520438943516276333
+    second: Elias Ward_27x31_14
+  - first:
+      213: -9135663801583449748
+    second: Elias Ward_27x31_15
+  - first:
+      213: 8306488305437767999
+    second: Elias Ward_27x31_16
+  - first:
+      213: -1147739950962093951
+    second: Elias Ward_27x31_17
+  - first:
+      213: -7191954464140200208
+    second: Elias Ward_27x31_18
+  - first:
+      213: -7765311534277150956
+    second: Elias Ward_27x31_19
+  - first:
+      213: 6511649180420912872
+    second: Elias Ward_27x31_20
+  - first:
+      213: 5259268880132750992
+    second: Elias Ward_27x31_21
+  - first:
+      213: 3748744703281488477
+    second: Elias Ward_27x31_22
+  - first:
+      213: 171943984007137901
+    second: Elias Ward_27x31_23
+  - first:
+      213: 804995146943166861
+    second: Elias Ward_27x31_24
+  - first:
+      213: 331916909829191459
+    second: Elias Ward_27x31_25
+  - first:
+      213: -115906902683293462
+    second: Elias Ward_27x31_26
+  - first:
+      213: -4789803658560461237
+    second: Elias Ward_27x31_27
+  - first:
+      213: -4142585356589982273
+    second: Elias Ward_27x31_28
+  - first:
+      213: 1361803841286474946
+    second: Elias Ward_27x31_29
+  - first:
+      213: -7539319465412743533
+    second: Elias Ward_27x31_30
+  - first:
+      213: -2017783929963578868
+    second: Elias Ward_27x31_31
+  - first:
+      213: -877226460736064308
+    second: Elias Ward_27x31_32
+  - first:
+      213: -1911521050760256559
+    second: Elias Ward_27x31_33
+  - first:
+      213: -1938731598003190062
+    second: Elias Ward_27x31_34
+  - first:
+      213: -334067133157751581
+    second: Elias Ward_27x31_35
+  - first:
+      213: -861444216661521945
+    second: Elias Ward_27x31_36
+  - first:
+      213: -3822782563134812697
+    second: Elias Ward_27x31_37
+  - first:
+      213: -8630743792232466927
+    second: Elias Ward_27x31_38
+  - first:
+      213: -3289106808736189506
+    second: Elias Ward_27x31_39
+  - first:
+      213: -7570732031372249556
+    second: Elias Ward_27x31_40
+  - first:
+      213: -7471356564893378469
+    second: Elias Ward_27x31_41
+  - first:
+      213: -2336296106152402258
+    second: Elias Ward_27x31_42
+  - first:
+      213: -6857121463316060913
+    second: Elias Ward_27x31_43
+  - first:
+      213: -5319309839881743094
+    second: Elias Ward_27x31_44
+  - first:
+      213: -1845772116598425419
+    second: Elias Ward_27x31_45
+  - first:
+      213: 4314109785407954449
+    second: Elias Ward_27x31_46
+  - first:
+      213: 4925736178148463332
+    second: Elias Ward_27x31_47
+  - first:
+      213: -7652451814753690664
+    second: Elias Ward_27x31_48
+  - first:
+      213: -5655428953905848859
+    second: Elias Ward_27x31_49
+  - first:
+      213: 8971962309948483810
+    second: Elias Ward_27x31_50
+  - first:
+      213: -435128173827729987
+    second: Elias Ward_27x31_51
+  - first:
+      213: 7057689527542866524
+    second: Elias Ward_27x31_52
+  - first:
+      213: -6382704434479704558
+    second: Elias Ward_27x31_53
+  - first:
+      213: 6889372404562033728
+    second: Elias Ward_27x31_54
+  - first:
+      213: -4213584231917675628
+    second: Elias Ward_27x31_55
+  - first:
+      213: -3636824053376365294
+    second: Elias Ward_27x31_56
+  - first:
+      213: -4391446115146845099
+    second: Elias Ward_27x31_57
+  - first:
+      213: -6120284395392801554
+    second: Elias Ward_27x31_58
+  - first:
+      213: 1069743164500670337
+    second: Elias Ward_27x31_59
+  - first:
+      213: 8644663096232895187
+    second: Elias Ward_27x31_60
+  - first:
+      213: 2191369239428090804
+    second: Elias Ward_27x31_61
+  - first:
+      213: -1385818876309737755
+    second: Elias Ward_27x31_62
+  - first:
+      213: -1404338317609062010
+    second: Elias Ward_27x31_63
+  - first:
+      213: 5696605198252618454
+    second: Elias Ward_27x31_64
+  - first:
+      213: -5502039265553071450
+    second: Elias Ward_27x31_65
+  - first:
+      213: 3569085140306223231
+    second: Elias Ward_27x31_66
+  - first:
+      213: -6732067113753341486
+    second: Elias Ward_27x31_67
+  - first:
+      213: -4325547627570793751
+    second: Elias Ward_27x31_68
+  - first:
+      213: 1972009984384727548
+    second: Elias Ward_27x31_69
+  - first:
+      213: 5292108247463212241
+    second: Elias Ward_27x31_70
+  - first:
+      213: -5022650529259789026
+    second: Elias Ward_27x31_71
+  - first:
+      213: -2834764467494108876
+    second: Elias Ward_27x31_72
+  - first:
+      213: -7977393759476367411
+    second: Elias Ward_27x31_73
+  - first:
+      213: 4222714928702918977
+    second: Elias Ward_27x31_74
+  - first:
+      213: 774239672578774865
+    second: Elias Ward_27x31_75
+  - first:
+      213: -8862851618608939645
+    second: Elias Ward_27x31_76
+  - first:
+      213: 260502691344776993
+    second: Elias Ward_27x31_77
+  - first:
+      213: 6462975872771136022
+    second: Elias Ward_27x31_78
+  - first:
+      213: 5544994915454238103
+    second: Elias Ward_27x31_79
+  - first:
+      213: -7864528781912102559
+    second: Elias Ward_27x31_80
+  - first:
+      213: -2238247998792495243
+    second: Elias Ward_27x31_81
+  - first:
+      213: 5002610465505086382
+    second: Elias Ward_27x31_82
+  - first:
+      213: -7987769065018852188
+    second: Elias Ward_27x31_83
+  - first:
+      213: 5788775437033297105
+    second: Elias Ward_27x31_84
+  - first:
+      213: -1645401534898883138
+    second: Elias Ward_27x31_85
+  - first:
+      213: -6603589296882528292
+    second: Elias Ward_27x31_86
+  - first:
+      213: 636123211230591102
+    second: Elias Ward_27x31_87
+  - first:
+      213: -4711671024594383489
+    second: Elias Ward_27x31_88
+  - first:
+      213: 7746660786273049829
+    second: Elias Ward_27x31_89
+  - first:
+      213: -1078480726608910587
+    second: Elias Ward_27x31_90
+  - first:
+      213: -2603991269539237013
+    second: Elias Ward_27x31_91
+  - first:
+      213: -5127481022768750616
+    second: Elias Ward_27x31_92
+  - first:
+      213: 8827984636698311110
+    second: Elias Ward_27x31_93
+  - first:
+      213: 8756410829196750173
+    second: Elias Ward_27x31_94
+  - first:
+      213: 6566619584513293738
+    second: Elias Ward_27x31_95
+  - first:
+      213: 2560166646453019921
+    second: Elias Ward_27x31_96
+  - first:
+      213: 8882613245607357192
+    second: Elias Ward_27x31_97
+  - first:
+      213: -6997058946567731765
+    second: Elias Ward_27x31_98
+  - first:
+      213: -3547935107288202463
+    second: Elias Ward_27x31_99
+  - first:
+      213: -8102427105116477828
+    second: Elias Ward_27x31_100
+  - first:
+      213: 5827568105317885962
+    second: Elias Ward_27x31_101
+  - first:
+      213: -8776118542952231913
+    second: Elias Ward_27x31_102
+  - first:
+      213: -7289391380675356861
+    second: Elias Ward_27x31_103
+  - first:
+      213: 8581158783653654664
+    second: Elias Ward_27x31_104
+  - first:
+      213: -866531085871551282
+    second: Elias Ward_27x31_105
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Elias Ward_27x31_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 279
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e05d22e81156c610800000000000000
+      internalID: 1641088281538810086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 248
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7715a0e8f5ac46280800000000000000
+      internalID: -9050886839354109577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_2
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 279
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94dc1767ba37bca60800000000000000
+      internalID: 7695371568556395849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_3
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 248
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76074751ecf0e7bc0800000000000000
+      internalID: -3783569259147005849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_4
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 279
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39431d6e14eede280800000000000000
+      internalID: -9012285312485739373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_5
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 248
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2acc362437b1edff0800000000000000
+      internalID: -9539967359136606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_6
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 279
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd8ad6cef51714b0800000000000000
+      internalID: -5469879038416089636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_7
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 248
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842013508c156f570800000000000000
+      internalID: 8500071266230796872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_8
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 279
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93e37195901e1ac0800000000000000
+      internalID: -3882647594170326115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_9
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 248
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7d5853e99b163e0800000000000000
+      internalID: -2062163065205041221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_10
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 279
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5219120f6b90950800000000000000
+      internalID: 6415860286637549012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_11
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 248
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781ddbc1dfb2031d0800000000000000
+      internalID: -3373147754791579257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_12
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 279
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3baef3883e26869e0800000000000000
+      internalID: -1627942535911445837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_13
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 279
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06061e060eb0d210800000000000000
+      internalID: 1355792421053924876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_14
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 248
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399ca0526d056eae0800000000000000
+      internalID: -1520438943516276333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_15
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 279
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69493fdc2a973180800000000000000
+      internalID: -9135663801583449748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_16
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 248
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39fd88aa13964370800000000000000
+      internalID: 8306488305437767999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_17
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 279
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180516878986210f0800000000000000
+      internalID: -1147739950962093951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_18
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 248
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6732cf48b013c90800000000000000
+      internalID: -7191954464140200208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_19
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 279
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417ba2d4d421c3490800000000000000
+      internalID: -7765311534277150956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 217
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6b3fced660e5a50800000000000000
+      internalID: 6511649180420912872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_21
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 217
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e34928e2dacf840800000000000000
+      internalID: 5259268880132750992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_22
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 217
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5268b82277360430800000000000000
+      internalID: 3748744703281488477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 217
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ac208742ed26200800000000000000
+      internalID: 171943984007137901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_24
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 217
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89f57332daeb2b00800000000000000
+      internalID: 804995146943166861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_25
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 248
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3277051cba43b9400800000000000000
+      internalID: 331916909829191459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_26
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 217
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8eb8e3947346ef0800000000000000
+      internalID: -115906902683293462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_27
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 217
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4623a333f2378db0800000000000000
+      internalID: -4789803658560461237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_28
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 217
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd18b801949286c0800000000000000
+      internalID: -4142585356589982273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_29
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 248
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc84a5e06916e210800000000000000
+      internalID: 1361803841286474946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_30
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 217
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ea2e724e4fe5790800000000000000
+      internalID: -7539319465412743533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_31
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 186
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a7705d4346ff3e0800000000000000
+      internalID: -2017783929963578868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_32
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 186
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4f0448e2773d3f0800000000000000
+      internalID: -877226460736064308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_33
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 186
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3e0c46bb9e875e0800000000000000
+      internalID: -1911521050760256559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_34
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 217
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6c13a22ed3815e0800000000000000
+      internalID: -1938731598003190062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_35
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 186
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4cffc56b72d5bf0800000000000000
+      internalID: -334067133157751581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_36
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 186
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e943109c098b04f0800000000000000
+      internalID: -861444216661521945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_37
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 186
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edcac6438fb2fac0800000000000000
+      internalID: -3822782563134812697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_38
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 217
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1167394af30793880800000000000000
+      internalID: -8630743792232466927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_39
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 186
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3f5fca8ceba52d0800000000000000
+      internalID: -3289106808736189506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_40
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 186
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26b264345b5fe690800000000000000
+      internalID: -7570732031372249556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_41
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 186
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b585f370ac8605890800000000000000
+      internalID: -7471356564893378469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_42
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 155
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea268a6d11fc39fd0800000000000000
+      internalID: -2336296106152402258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_43
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 155
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05e6551c5c96d0a0800000000000000
+      internalID: -6857121463316060913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_44
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 186
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05db9f22e30e26b0800000000000000
+      internalID: -5319309839881743094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_45
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 155
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b874dd0a008266e0800000000000000
+      internalID: -1845772116598425419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_46
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 155
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e17412efbcedb30800000000000000
+      internalID: 4314109785407954449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_47
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 155
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e254d3d4fabb5440800000000000000
+      internalID: 4925736178148463332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_48
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 186
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db10d07e970dc590800000000000000
+      internalID: -7652451814753690664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_49
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 155
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed9bf58451e381b0800000000000000
+      internalID: -5655428953905848859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_50
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 155
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e82ca67f20d28c70800000000000000
+      internalID: 8971962309948483810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_51
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 155
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5db373b3d16f9f0800000000000000
+      internalID: -435128173827729987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_52
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 155
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52ef286b33f1f160800000000000000
+      internalID: 7057689527542866524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_53
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 155
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216d68442241c67a0800000000000000
+      internalID: -6382704434479704558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_54
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 124
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c7c4353b7fb9f50800000000000000
+      internalID: 6889372404562033728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_55
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 124
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b1c5137775685c0800000000000000
+      internalID: -4213584231917675628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_56
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 124
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21dc7ebcac7678dc0800000000000000
+      internalID: -3636824053376365294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_57
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 124
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554376076037e03c0800000000000000
+      internalID: -4391446115146845099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_58
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 124
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4ee30e4c1601ba0800000000000000
+      internalID: -6120284395392801554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_59
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 155
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187f6f88dbd78de00800000000000000
+      internalID: 1069743164500670337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_60
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 124
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2e3edd84308f770800000000000000
+      internalID: 8644663096232895187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_61
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 124
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb44df76be496e10800000000000000
+      internalID: 2191369239428090804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_62
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 124
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eee68a031594cce0800000000000000
+      internalID: -1385818876309737755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_63
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 124
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681317a9db9c28ce0800000000000000
+      internalID: -1404338317609062010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_64
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 124
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2bd73fe386e0f40800000000000000
+      internalID: 5696605198252618454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_65
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 124
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a245746074d4a3b0800000000000000
+      internalID: -5502039265553071450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_66
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 93
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70e3197600f78130800000000000000
+      internalID: 3569085140306223231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_67
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 62
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d194a8c0a4e292a0800000000000000
+      internalID: -6732067113753341486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_68
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 93
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2fb97b95198f3c0800000000000000
+      internalID: -4325547627570793751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_69
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 62
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf976c4f1acfd5b10800000000000000
+      internalID: 1972009984384727548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_70
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 93
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4b5fa8968517940800000000000000
+      internalID: 5292108247463212241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_71
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 62
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15ea8c64f5fb4ab0800000000000000
+      internalID: -5022650529259789026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_72
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 93
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4314d1d6cb4e8a8d0800000000000000
+      internalID: -2834764467494108876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_73
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 62
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf3efc44aa9a4190800000000000000
+      internalID: -7977393759476367411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_74
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 93
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1419311dad81a9a30800000000000000
+      internalID: 4222714928702918977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_75
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 62
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157921f41e6aeba00800000000000000
+      internalID: 774239672578774865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_76
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 93
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d71d70963d00580800000000000000
+      internalID: -8862851618608939645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_77
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 62
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f73ac41dd7d9300800000000000000
+      internalID: 260502691344776993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_78
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 93
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a9170605a11b950800000000000000
+      internalID: 6462975872771136022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_79
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 62
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d3ff83f77c3fc40800000000000000
+      internalID: 5544994915454238103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_80
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 93
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1692b4cadb49bd290800000000000000
+      internalID: -7864528781912102559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_81
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 62
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f8eb8cd4520f0e0800000000000000
+      internalID: -2238247998792495243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_82
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 93
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab0512a6b7dc6540800000000000000
+      internalID: 5002610465505086382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_83
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 62
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac72bb3b5eb52190800000000000000
+      internalID: -7987769065018852188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_84
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 93
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d450e8f69cd55050800000000000000
+      internalID: 5788775437033297105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_85
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 62
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5387f850c5a29e0800000000000000
+      internalID: -1645401534898883138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_86
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 93
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfceb495865b54a0800000000000000
+      internalID: -6603589296882528292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_87
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 62
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78b7c6b0b6f3d800800000000000000
+      internalID: 636123211230591102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_88
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 31
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d0d88aa28cc9eb0800000000000000
+      internalID: -4711671024594383489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_89
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecd04901faa18b60800000000000000
+      internalID: 7746660786273049829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_90
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507ee514e777801f0800000000000000
+      internalID: -1078480726608910587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_91
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 31
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6335e4acb3ccdbd0800000000000000
+      internalID: -2603991269539237013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_92
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 31
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efdf452d2787d8b0800000000000000
+      internalID: -5127481022768750616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_93
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 31
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c93201214d438a70800000000000000
+      internalID: 8827984636698311110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_94
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 31
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5de7a57145058970800000000000000
+      internalID: 8756410829196750173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_95
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 31
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadb90e78b1512b50800000000000000
+      internalID: 6566619584513293738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_96
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 31
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115a2a7200a878320800000000000000
+      internalID: 2560166646453019921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_97
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 31
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b2b9d4fa1654b70800000000000000
+      internalID: 8882613245607357192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_98
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 31
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc58c59c5f375ee90800000000000000
+      internalID: -6997058946567731765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_99
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 31
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12303f351d333cec0800000000000000
+      internalID: -3547935107288202463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_100
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c762905f9756e8f80800000000000000
+      internalID: -8102427105116477828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_101
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 0
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a086ed5e05eafd050800000000000000
+      internalID: 5827568105317885962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_102
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 0
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c0d9cdea6f43680800000000000000
+      internalID: -8776118542952231913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_103
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3471d0ef821e6da90800000000000000
+      internalID: -7289391380675356861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_104
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 0
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88036e4e276661770800000000000000
+      internalID: 8581158783653654664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elias Ward_27x31_105
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecceac7819679f3f0800000000000000
+      internalID: -866531085871551282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

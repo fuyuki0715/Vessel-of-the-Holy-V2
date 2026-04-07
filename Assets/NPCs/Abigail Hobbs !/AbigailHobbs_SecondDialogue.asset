@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ec676919ffaaef4db196e05ccc49a24, type: 3}
+  m_Name: AbigailHobbs_SecondDialogue
+  m_EditorClassIdentifier: 
+  npcName: Abigail Hobbs
+  npcPortrait: {fileID: 0}
+  dialogueLines:
+  - Good morning, Sir Elias.
+  - "I am in need of your help\u2026 "
+  - "I have been experiencing trouble resting ever since my daughter has\u2026 gone."
+  - ' I feel her presence within the house, and I am worried that her soul may not
+    yet be at peace.'
+  - Will you please guide me and my daughter to peace?
+  - Thank you once again, Divine Judge! Please, follow me inside
+  - I understand Sir Elias....
+  autoProgressLines: 01010101010000
+  endDialogueLines: 00000000000101
+  autoProgressDelay: 20
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 4
+    choices:
+    - I will gladly help you, Miss Abigail.
+    - Sorry, Miss Abigail. I am quite busy right now.
+    nextDialogueIndexes: 0500000006000000
+    givesQuest: 0100
+  questInProgressIndex: 1
+  questCompletedIndex: 0
+  quest: {fileID: 11400000, guid: 944fac37f0634324a9c97d82b87cc29e, type: 2}

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ec676919ffaaef4db196e05ccc49a24, type: 3}
+  m_Name: AbigailHobbsDialogue
+  m_EditorClassIdentifier: 
+  npcName: Mary Hobbs
+  npcPortrait: {fileID: -766053003, guid: 83a2561e7e14aa44f9df7f0c1ee53555, type: 3}
+  dialogueLines:
+  - "Sir Elias, I am sorry for interrupting your morning duties, but\u2026"
+  - would you be available to join my prayers for my daughter?
+  - Thank you, Divine Judge.
+  - Please head to the church first.
+  - I will just finish my morning errands here.
+  - Ah...
+  - Don't fret Sir, I understand.
+  - When you are available, please do come by once in a while.
+  - I will be with you shortly sir.
+  - I am deeply grateful for your time Sir
+  - Thank you.
+  autoProgressLines: 0100000000000000010000
+  endDialogueLines: 0000000001000001010001
+  autoProgressDelay: 20
+  typingSpeed: 0.03
+  voiceSound: {fileID: 8300000, guid: 0d2c7aa4f1d4e634bb75f92c7cd818ed, type: 3}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 1
+    choices:
+    - Of course, Miss Hobbs.
+    - Forgive me, Miss Hobbs, for I hve other things to do.
+    nextDialogueIndexes: 0200000005000000
+    givesQuest: 0100
+  questInProgressIndex: 8
+  questCompletedIndex: 9
+  quest: {fileID: 11400000, guid: d300281cff923bf49ac44bdb951f423d, type: 2}

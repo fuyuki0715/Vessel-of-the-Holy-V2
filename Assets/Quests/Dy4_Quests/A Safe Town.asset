@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b20dc34624fe464498dfd9ce0492367, type: 3}
+  m_Name: A Safe Town
+  m_EditorClassIdentifier: 
+  questID: a_91b1e02f-1902-4a70-a523-b248a68a6e2b
+  questName: A Safe Town
+  description: Patrol the village
+  objectives:
+  - objectiveID: 
+    description: Patrol the village with the townspeople.
+    type: 2
+    requiredAmnt: 1
+    currentAmnt: 0

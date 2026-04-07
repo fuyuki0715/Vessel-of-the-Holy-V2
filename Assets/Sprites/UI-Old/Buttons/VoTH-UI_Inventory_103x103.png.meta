@@ -1,0 +1,580 @@
+fileFormatVersion: 2
+guid: 2a22e7f920f05584ab16930369bde8ff
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 103
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 56.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e15e0f4db80a34aa42c44578cdaf83
+      internalID: 357147177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 56.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 595067cb53de2be448804ef376b3d243
+      internalID: -1391143049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 56.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1315fc6c346484a4e866f2f30a08935d
+      internalID: 395153576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 56.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 493ecc16da3c1434181a61a314ce7e1b
+      internalID: -485971387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 56.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a4069d698e9c5a46b62804f58b14849
+      internalID: -586986328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 38.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f00c29bd6a7b6ea428cd05ee4b2770e4
+      internalID: -1176109709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_6
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 38.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 705434eb6a09dc34ab27e1cc01e7c95c
+      internalID: 1858977175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_7
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 38.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc4777fc53ce94041b69673e80d27fdf
+      internalID: -1029155215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_8
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 38.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7f8622f81a3044bb4762885118b4d7
+      internalID: -587475783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 38.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb98fb6f8328e7447a0d4276ceeb27bc
+      internalID: 1102319307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 20.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e858cac718705364cb336d30b4e4eabb
+      internalID: 486092992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_11
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 20.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ac9fe640a2c3854f8dbd1c6f58a6483
+      internalID: 1340173071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_12
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 20.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bc5f5d4b581cc2499f06bb598083a3a
+      internalID: 1946443601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_13
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 20.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2d8791c342c558458628f834119c27c
+      internalID: 962155242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_14
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 20.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e5ca00becd3ec41a00bc8852d99522
+      internalID: -1495700032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b4274fe142117447a126559e8e842a4
+      internalID: -1065141393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_16
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3705f6acd8fe1ae4e9a9a1b349ef0aec
+      internalID: 1995643016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_17
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 2.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b0e35651dd5ee43b53f5eba10c37ce
+      internalID: -81525735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_18
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 2.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96158143175c0ac4fb8378e7a23ab70c
+      internalID: 1280243525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoTH-UI_Inventory_103x103_19
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 2.25
+        width: 18.4
+        height: 18.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c047402ee4d56a40876467d87ae2f1a
+      internalID: 1143816841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      VoTH-UI_Inventory_103x103_0: 357147177
+      VoTH-UI_Inventory_103x103_1: -1391143049
+      VoTH-UI_Inventory_103x103_10: 486092992
+      VoTH-UI_Inventory_103x103_11: 1340173071
+      VoTH-UI_Inventory_103x103_12: 1946443601
+      VoTH-UI_Inventory_103x103_13: 962155242
+      VoTH-UI_Inventory_103x103_14: -1495700032
+      VoTH-UI_Inventory_103x103_15: -1065141393
+      VoTH-UI_Inventory_103x103_16: 1995643016
+      VoTH-UI_Inventory_103x103_17: -81525735
+      VoTH-UI_Inventory_103x103_18: 1280243525
+      VoTH-UI_Inventory_103x103_19: 1143816841
+      VoTH-UI_Inventory_103x103_2: 395153576
+      VoTH-UI_Inventory_103x103_3: -485971387
+      VoTH-UI_Inventory_103x103_4: -586986328
+      VoTH-UI_Inventory_103x103_5: -1176109709
+      VoTH-UI_Inventory_103x103_6: 1858977175
+      VoTH-UI_Inventory_103x103_7: -1029155215
+      VoTH-UI_Inventory_103x103_8: -587475783
+      VoTH-UI_Inventory_103x103_9: 1102319307
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ec676919ffaaef4db196e05ccc49a24, type: 3}
+  m_Name: Edward Marsh
+  m_EditorClassIdentifier: 
+  npcName: Edward Marsh
+  npcPortrait: {fileID: 0}
+  dialogueLines:
+  - Good morning, Divine Judge. It is nice to see a fellow believer.
+  - Would you mind conducting a sermon in the church? As I have my own personal business
+    to deal with.
+  - Excellent, thank you for your service.
+  - Hmm...
+  - Alright then. I suppose you are also full of work.
+  - But once you have some extra time, come back to me.
+  - Take your time, head to the church once your ready.
+  - Once again, I thank you for your service and faith
+  autoProgressLines: 010100
+  endDialogueLines: 0000010000010101
+  autoProgressDelay: 20
+  typingSpeed: 0.03
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 1
+    choices:
+    - It would be my pleasure.
+    - I am sorry, Sir Edward, I am busy right now.
+    nextDialogueIndexes: 0200000003000000
+    givesQuest: 0100
+  questInProgressIndex: 6
+  questCompletedIndex: 7
+  quest: {fileID: 11400000, guid: b4d00c2a6d1681b4aa8191d4dcd805ee, type: 2}

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ec676919ffaaef4db196e05ccc49a24, type: 3}
+  m_Name: Thomas Greene
+  m_EditorClassIdentifier: 
+  npcName: Thomas Greene
+  npcPortrait: {fileID: 0}
+  dialogueLines:
+  - Good morning, Sir Elias.
+  - ' It is rare to see someone like you outside the village.'
+  - Since you are here, it would be nice to ask for your assistance in repairing
+    my fence.
+  - I am unsure of what has happened, but I woke up to see most of them in pieces.
+  - Would you be able to help me out?
+  - Thank you, Divine Judge.
+  - ' In exchange, I will gladly offer you my food at half the price.'
+  - Alright, come by any time you are free.
+  - Get my toolbox near the house to make fixing it easier.
+  - Not a bad job Mr. Divine Judge.
+  - 'Thank you for your help, I will someday surely repay this debt. '
+  autoProgressLines: 0100000000000000000000
+  endDialogueLines: 0000000000000101010100
+  autoProgressDelay: 20
+  typingSpeed: 0.04
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 4
+    choices:
+    - Of course, Sir Thomas.
+    - I apologize sir Thomas, I have other things to do.
+    nextDialogueIndexes: 0500000007000000
+    givesQuest: 0100
+  questInProgressIndex: 8
+  questCompletedIndex: 9
+  quest: {fileID: 11400000, guid: 3c7c978397f391847aab276668216ae5, type: 2}

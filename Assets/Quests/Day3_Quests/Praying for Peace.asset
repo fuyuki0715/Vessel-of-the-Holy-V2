@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b20dc34624fe464498dfd9ce0492367, type: 3}
+  m_Name: Praying for Peace
+  m_EditorClassIdentifier: 
+  questID: P_2998d089-4ec3-4267-ae3c-8c478e46b65b
+  questName: Praying for Peace
+  description: 'Abigail Hobbs is still in low spirits after her daughter''s death.
+    Pray with her inside the church to help her calm down. '
+  objectives:
+  - objectiveID: 
+    description: Go inside the church
+    type: 2
+    requiredAmnt: 1
+    currentAmnt: 0
+  - objectiveID: 
+    description: Pray beside Mrs. Hobbs
+    type: 2
+    requiredAmnt: 1
+    currentAmnt: 0
